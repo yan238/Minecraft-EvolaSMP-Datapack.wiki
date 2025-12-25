@@ -19,6 +19,8 @@ Max level is 5. Can only be enchanted on a club. Provides 2 knockback for each l
 A mound of cobblestone with 3 torches on it. Generates in plains biomes, deserts, badlands, beaches, and shores. Decently tall.
 
 ## Changes to vanilla Minecraft
-### Eye of ender recipe
+### Changed eye of ender recipe
 Crafted with 1 ender pearl, 1 blaze powder, 1 wind charge, 1 prismarine shard, and 1 echo shard.
+### Added dragon's breath recipe
+Crafted with 1 bottle o' enchanting and 1 crying obsidian for 2 dragon's breath
 
