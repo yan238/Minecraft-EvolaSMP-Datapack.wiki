@@ -3,7 +3,7 @@
 <details>
 
 ## Soul Meter
-Whenever a mob that drops experience is killed with the Soul Collector, the player's soul meter increases by 1, until the limit of 99 soul. Soul is required to use Spells.
+Whenever a mob excluding Snow Golem, Copper Golem, Iron Golem is killed with the Soul Collector, the player's soul meter increases by 1, until the limit of 99 soul. Soul is required to use Spells.
 
 ## Spells
 - Whenever a spell is performed, a cooldown of 60 seconds will start, and no other spells can be performed within this timeframe.
