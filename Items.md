@@ -30,7 +30,7 @@ Loot pools:
 Common
 </summary>
 
-| Item | Count | Rarity |
+| Item | Count | Chance |
 | --- | --- | --- |
 | Grass Block | x64 | 1% |
 | Poisonous Potato | x640 | 1% |
@@ -60,9 +60,91 @@ Common
 | Crossbow | x1 | 4% |
 | Bow | x1 | 4% |
 | Copper Ingot | x12-50 | 4% |
-
-WIP
+| Dead Bush | x16-48 | 5% |
+| Rotten Flesh | x14-50 | 5% |
+| Dirt | x10-54 | 5% |
+| | | |
 
 </details>
 
+<details>
+
+<summary>
+Uncommon
+</summary>
+
+| Item | Count | Chance |
+| --- | --- | --- |
+| Infested Stone | x64 | 3% |
+| Axolotl Bucket | x1 | 3% |
+| Nautilus Shell | x1 | 4% |
+| Obsidian | x10-22 | 4% |
+| Turtle Helmet | x1 | 4% |
+| Spectral Arrow | x12-20 | 5% |
+| Experience Bottle | x6-10 | 5% |
+| Random Enchanted Book | x1 | 5% |
+| Bookshelf | x6-10 | 6% |
+| Blue Ice | x16-48 | 6% |
+| Cobweb | x24-40 | 6% |
+| Emerald | x6-30 | 6% |
+| Gold Ingot | x6-30 | 6% |
+| Waxed Weathered Copper Golem Statue | x1 | 7% |
+| Amethyst Shard | x18-30 | 7% |
+| Lapis Lazuli | x22-40 | 7% |
+| Quartz | x22-40 | 8% |
+| Redstone Dust | x22-40 | 8% |
+| | | |
+
+</details>
+
+<details>
+
+<summary>
+Rare
+</summary>
+
+| Item | Count | Chance |
+| --- | --- | --- |
+| Trident | 1x | 5% |
+| Diamond | x2-20 | 6% |
+| Random Lingering Potion | 7% |
+| Random Tipped Arrow | x6-10 | 8% |
+| Ender Pearl | x6-10 | 9% |
+| Random Diamond Gear | x1 | 9% |
+| Random Splash Potion | x1 | 10% |
+| Random Potion | x1 | 11% |
+| TNT | x4-12 | 11% |
+| Wemmbu's Head | x1 | 12% |
+| Enchanted Carved Pumpkin | x1 | 12% |
+| | | |
+
+</details>
+
+<details>
+
+<summary>
+Epic
+</summary>
+
+| Item | Count | Chance |
+| --- | --- | --- |
+| Loot Box | x1 | 3% |
+| Enchanted Golden Apple | x1 | 5% |
+| Netherite Scrap | x1-2 | 7% |
+| Splash Potion of Cloud Nine | x1 | 9% |
+| Enchanted Shield with Thing banner pattern | x1 | 10% |
+| Enchanted Trident | x1 | 10% |
+| Enchanted Diamond Gear | x1 | 11% |
+| Enchanted Bow | x1 | 13% |
+| Enchanted Crossbow | x1 | 15% |
+| Enchanted Fishing Rod | x1 | 17% |
+| | | |
+
+</details>
+
+***
+Notes:
+- The enchantments Wind Burst, Soul Speed, and Swift Sneak are not obtainable on equipment or enchanted books in Loot Boxes.
+- The potions Night Vision, Wind Charging, Weaving, Oozing, and Infestation are not obtainable in any form in Loot Boxes.
+- All enchanted items are randomly enchanted at a level from 40-50, with the exceptions of the enchanted Fishing Rod, randomly enchanted at level 70, and the enchanted Shield, always enchanted with Unbreaking 3 and Mending.
 </details>
