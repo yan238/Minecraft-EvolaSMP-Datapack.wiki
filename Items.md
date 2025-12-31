@@ -160,7 +160,7 @@ Obtained from Loot Boxes. On splash impact, the Levitation effect is applied to 
 Has a 50% chance to be dropped by the Warden. Increases experience gain from mobs killed by 50% when held in the offhand.
 
 ### Soul Collector
-Has a 50% chance to be dropped by the Warden. Allows the user to gain soul from killing mobs when held in the offhand, in exchange for the mobs not dropping experience. Works on all mobs except for the ones that do not drop experience. See: Soul Mechanics
+Has a 50% chance to be dropped by the Warden. Allows the user to gain soul from killing mobs when held in the offhand, in exchange for the mobs not dropping experience. Works on all mobs except for the ones that do not drop experience. See: [Soul Mechanics](https://github.com/yan238/Minecraft-EvolaSMP-Datapack/wiki/Mechanics#soul-mechanics)
 
 ### Spells
-See: Soul Mechanics
+See: [Soul Mechanics](https://github.com/yan238/Minecraft-EvolaSMP-Datapack/wiki/Mechanics#soul-mechanics)
