@@ -164,3 +164,6 @@ Has a 50% chance to be dropped by the Warden. Allows the user to gain soul from 
 
 ### Spells
 See: [Soul Mechanics](https://github.com/yan238/Minecraft-EvolaSMP-Datapack/wiki/Mechanics#soul-mechanics)
+
+### Long Pointy Stick
+Crafted with 3 Wooden Spears. Acts like a normal Wooden Spear, except that it has an attack range of minimum 10 blocks and maximum 20 block, cannot use the charge attack and cannot be enchanted.
