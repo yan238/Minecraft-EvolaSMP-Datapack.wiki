@@ -8,6 +8,7 @@ Crafted with 1 stick, 2 leather and 2 feathers. Acts like an elytra, except with
 Crafted with 1 totem of undying, 2 netherite ingots, 2 wither skeleton skulls, 2 heart of the seas, and 2 soul sand. Gives the player 1 permanent heart when eaten.
 ### Loot Box
 Crafted with 1 chest, 1 iron block, 1 gold block, 1 emerald block, and 1 diamond block. Contains various loot.
+
 <details>
 <summary>
 Detailed loot table and mechanics of the loot box
@@ -148,3 +149,9 @@ Notes:
 - The potions Night Vision, Wind Charging, Weaving, Oozing, and Infestation are not obtainable in any form in Loot Boxes.
 - All enchanted items are randomly enchanted at a level from 40-50, with the exceptions of the enchanted Fishing Rod, randomly enchanted at level 70, and the enchanted Shield, always enchanted with Unbreaking 3 and Mending.
 </details>
+
+### Wemmbu's Head
+Obtained from Loot Boxes. When equipped, increases the range of the user's Mace by 0.2 blocks.
+
+### Splash Potion of Cloud Nine
+Obtained from Loot Boxes. On splash impact, the Levitation effect is applied to nearby entities, for a duration of 1 hour.
