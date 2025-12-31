@@ -1,8 +1,6 @@
-<details>
+# Soul Mechanics:
 
-<summary>
-# Soul Mechanics
-</summary>
+<details>
 
 Test
 
