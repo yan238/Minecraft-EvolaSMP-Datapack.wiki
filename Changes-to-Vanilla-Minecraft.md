@@ -1,10 +1,10 @@
-### Changed eye of ender recipe
-Crafted with 1 ender pearl, 1 blaze powder, 1 wind charge, 1 prismarine shard, and 1 echo shard.
 ### Added dragon's breath recipe
 Crafted with 1 bottle o' enchanting and 1 crying obsidian for 2 dragon's breath.
-### Changed ender chest recipe
-Crafted with 7 obsidian, 1 ender pearl, and 1 blaze rod.
-### Changed end crystal recipe
-Crafted with 6 glass, 1 ender pearl, 1 blaze powder, and 1 ghast tear.
 ### Changed Warden loot table
 The Warden has a 50% chance of dropping a Soul Catalyst, and a 50% chance of dropping a Soul Collector when killed.
+### Changed end city ship structure
+Replaced the item frame with an elytra to a vault that is unlocked with an eye of ender.
+### Change Ender Dragon
+It now has 1000 health. It has a 10% to spawn a end crystal at its location when damaged. Dragon fireballs now summon many shulker bullets.
+### End crystal
+It now does 1 magic damage to all players that in within 10 blocks of it per tick. (Note that it doesn't deal 20 damage per tick, due to invisibility frames)
