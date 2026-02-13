@@ -162,6 +162,9 @@ Has a 50% chance to be dropped by the Warden. Increases experience gain from mob
 ### Soul Collector
 Has a 50% chance to be dropped by the Warden. Allows the user to gain soul from killing mobs when held in the offhand, in exchange for the mobs not dropping experience. Works on all mobs except for a selected few. See: [Soul Mechanics](https://github.com/yan238/Minecraft-EvolaSMP-Datapack/wiki/Mechanics#soul-mechanics)
 
+### OneMace
+Crafted with 1 breeze rod, 2 heavy cores, and 4 enchanting tables. Increases the player's gravity by 100%, and the player's jump strength by 50% when held. It is enchanted with Density V and Breach IV when first crafted. It can only be crafted once in the whole world. Technical note: Use the command `/function evola_datapack_reset_onemace` to allow the OneMace to be crafted again, even after being crafted before.
+
 ### Spells
 See: [Soul Mechanics](https://github.com/yan238/Minecraft-EvolaSMP-Datapack/wiki/Mechanics#soul-mechanics)
 
