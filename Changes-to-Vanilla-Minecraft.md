@@ -10,3 +10,5 @@ It now has 1000 health. It has a 10% to spawn a end crystal at its location when
 It now does 1 magic damage to all players that in within 10 blocks of it per tick. (Note that it doesn't deal 20 damage per tick, due to invisibility frames)
 ### Added cobweb recipe
 Crafted with 5 string for 3 cobweb.
+### Added echo shard recipe
+Crafted with 4 sculk shriekers, 4 amethyst shards, and 1 ancient debris, for 8 echo shards.
