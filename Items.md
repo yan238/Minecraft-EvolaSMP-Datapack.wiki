@@ -169,4 +169,19 @@ Crafted with 1 breeze rod, 2 heavy cores, and 4 enchanting tables. Increases the
 See: [Soul Mechanics](https://github.com/yan238/Minecraft-EvolaSMP-Datapack/wiki/Mechanics#soul-mechanics)
 
 ### Long Pointy Stick
-Crafted with 3 Wooden Spears. Acts like a normal Wooden Spear, except that it has an attack range of minimum 10 blocks and maximum 20 block, cannot use the charge attack and cannot be enchanted.
+Crafted with 3 wooden spears. Acts like a normal Wooden Spear, except that it has an attack range of minimum 10 blocks and maximum 20 block, cannot use the charge attack and cannot be enchanted.
+
+### Rift Shatterer
+Crafted with 6 crying obsidian, 1 creeper head, 1 nether star, and 1 dragon egg. Used to travel to the rift dimension. Crafting it will cause the ender dragon to spawn a dragon egg upon death and also gain 1 point of armour after being respawned. An announcement in the chat will also be made.
+
+### Riftshard
+Crafted with 4 crying obsidian, 2 sculk catalysts, 1 echo shard, 1 ender pearl, and 1 diamond block for 4 riftshards. Used to travel into the rift dimension. Applies the effect darkness and glowing on the player upon consumption.
+
+### Lump of Overworld
+Crafted with 1 echo shard, 1 torchflower, 1 pale hanging moss, 1 mycelium, 1 cactus flower, 1 mangrove propagule, 1 sea pickle, 1 glow berries and 1 rabbit foot for 4 lump of overworld. Used to travel out of the rift dimension. Applies the effect nausea and hunger on the player upon consumption.
+
+### Netherstone
+Crafted with 1 echo shard, 1 obsidian, 1 magma block, 1 gilded blackstone, 1 nether wart block, 1 red nether bricks, 1 soul soil, 1 warped fungus and 1  shroomlight. Used to travel out of the rift dimension. Applies the effect wither and fire resistance on the player upon consumption.
+
+### End Blob
+Crafted with 1 echo shard, 1 chorus flower, 1 popped chorus fruit, 1 end crystal, 1 ender pearl, 1 shulker shell, 1 dragon breath, 1 end stone and 1 chorus plant. Used to travel out of the rift dimension. Applies the effect slowness and levitation on the player upon consumption.
